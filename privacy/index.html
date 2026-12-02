@@ -17,13 +17,13 @@
   </head>
   <body>
     <h1>Call Me Maybe privacy policy</h1>
-<p class="updated">Updated December 1, 2026</p>
+<p class="updated">Updated December 2, 2026</p>
 
 <p>Call Me Maybe is a small iPhone app made by Matt Zollinhofer for family and friends. It shows the people you connect with when you're free for a phone call, and lets you know when you're both free. This page says exactly what it collects and why. Questions: <a href="mailto:mattz@hey.com">mattz@hey.com</a>.</p>
 
 <h2>The short version</h2>
 <ul>
-  <li>Your location never leaves your phone. The server only learns "driving since 3:10 PM".</li>
+  <li>Your location never leaves your phone. The server only learns "driving since 3:10 PM" or "walking since 7:24 AM".</li>
   <li>Only the people you connect with see your name and whether you're free.</li>
   <li>No ads, no analytics, no tracking, and nothing is sold or shared.</li>
   <li>You can delete your account and everything about you from the app.</li>
@@ -33,17 +33,18 @@
 <ul>
   <li><strong>Your account.</strong> Sign in with Apple gives the app an anonymous Apple ID number and, the first time, your first name if you choose to share it. Your first name is what your people see. The app doesn't ask for your email address.</li>
   <li><strong>Your people.</strong> Who you're connected to, the invites you've sent (each link is stored only as a scrambled code), and your settings for each person: whether you get notified about them and whether you hide your status from them.</li>
-  <li><strong>Your status.</strong> Whether you're free now and until when, whether you're driving and since when, whether you're on a phone call, and whether you share what you're doing. Only your current status is kept; each change replaces the last.</li>
+  <li><strong>Your status.</strong> Whether you're free now and until when, whether you're driving or walking and since when, whether you're on a phone call, whether you're "Usually free" and any "Not now" you've set, and whether you share what you're doing. Only your current status is kept; each change replaces the last.</li>
   <li><strong>Calls.</strong> When you call someone in your circle from the app: who called whom, when the call started and ended, and what each of you was doing (for example, driving). Both of you see it in your call history.</li>
-  <li><strong>Notifications.</strong> Your phone's push notification token, so the server can send "you're both free" notifications through Apple.</li>
-  <li><strong>Drive log.</strong> Technical notes the app writes while it watches for drives: what woke it, whether motion said "in a car", how accurate a location reading was and how fast you were going (never where you were), when a drive started and ended, and the titles of notifications that arrived. These are used only to make drive detection work better, and are deleted after 14 days.</li>
+  <li><strong>Notifications.</strong> Your phone's push notification token, so the server can send "you're both free" notifications through Apple. While you're on a call it also sends a silent notification every few minutes that only asks the app whether the call is still going.</li>
+  <li><strong>Drive log.</strong> Technical notes the app writes while it watches for drives and walks: what woke it, whether motion said in a car, walking, running, cycling or still, whether you'd left or come back to home (never where home is), the phone's battery level, how accurate a location reading was and how fast you were going (never where you were), when a drive started and ended, and the titles of notifications that arrived. These are used only to make drive detection work better, and are deleted after 14 days.</li>
   <li><strong>Sign-in.</strong> A scrambled copy of the key the app uses to stay signed in.</li>
 </ul>
 
 <h2>What stays on your phone</h2>
 <ul>
-  <li><strong>Location.</strong> Used only to notice when a drive starts and ends. With "Always" allowed, the app can notice drives while it's closed. Between drives it uses only Apple's low-power significant location changes and visits; during a drive it uses location updates so it can tell when you've parked, and stops when the drive ends. Locations are never sent anywhere.</li>
-  <li><strong>Motion &amp; Fitness.</strong> Used to tell whether you're in a car. It stays on your phone.</li>
+  <li><strong>Location.</strong> Used only to notice when a drive or walk starts and ends. With "Always" allowed, the app can notice them while it's closed. Between them it uses only Apple's low-power significant location changes and visits, plus a circle around home if you set one; during a drive or walk it uses location updates so it can tell when you've stopped, and stops when it ends. Locations are never sent anywhere.</li>
+  <li><strong>Home.</strong> If you set home on the map (optional, for walks), the app keeps that spot on your phone and asks iOS to tell it when you leave or come back to a circle about a block or two around it, so time in the yard doesn't count as a walk. Home is never sent anywhere.</li>
+  <li><strong>Motion &amp; Fitness.</strong> Used to tell whether you're in a car, walking or still. It stays on your phone.</li>
   <li><strong>Contacts.</strong> When you invite someone, you pick one contact. The app keeps that contact's name and phone number on your phone so it can show them and call them. It never reads your whole address book and never sends contacts to the server. The invite itself is a text message you send from Messages.</li>
   <li><strong>Phone calls.</strong> The app checks only whether a call is in progress, so your people see you as busy. It can't see who you're calling. The server only learns "on a call".</li>
   <li><strong>CarPlay.</strong> If you set up the optional Shortcuts automations, the app learns when CarPlay connects and disconnects. The server only learns "driving".</li>
